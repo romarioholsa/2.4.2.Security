@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="">
+<h1>User Information</h1>
+<p>Username: <span th:text="${user.username}"></span></p>
+<p>Roles: <span th:text="${user.roles}"></span></p>
+<form th:action="@{/logout}" method="post">
+    <button type="submit">Logout</button>
+</form>
+</html>
